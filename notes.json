@@ -1,5 +1,41 @@
 [
     {
+        "date": "05-Dec-2026",
+        "session": "Evening",
+        "title": "Practice Session",
+        "subject": "SQL",
+        "body": "Doubts discussion session",
+        "time": "09:00 PM",
+        "batch": "DEC_2026"
+    },
+    {
+        "date": "05-Dec-2026",
+        "session": "Evening",
+        "title": "Practice Session",
+        "subject": "SQL",
+        "body": "Doubts discussion session",
+        "time": "09:00 PM",
+        "batch": "NOV_2026"
+    },
+    {
+        "date": "05-Dec-2026",
+        "session": "Afternoon",
+        "title": "Practice Session",
+        "subject": "SQL",
+        "body": "Doubts discussion session ",
+        "time": "09:00 PM",
+        "batch": "DEC_2026"
+    },
+    {
+        "date": "05-Dec-2026",
+        "session": "Afternoon",
+        "title": "Practice Session",
+        "subject": "SQL",
+        "body": "Doubts discussion sesssion",
+        "time": "03:00 PM",
+        "batch": "NOV_2026"
+    },
+    {
         "date": "04-Dec-2026",
         "session": "Evening",
         "title": "Practice Session",
